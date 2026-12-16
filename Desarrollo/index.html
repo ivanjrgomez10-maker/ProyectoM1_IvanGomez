@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Studio</title>
+    <link rel="stylesheet" href="estilos.css"/>
+</head>
+<body>
+    <header class="app-header">
+        <h1>Color studio</h1>
+        <p>Generador de paletas de colores</p>
+    </header>
+    <main class="app-main">
+        <section class="controls" aria-label="controles de generacion">
+            <label for="palette-size">tamaño:</label>
+            <select id="palette-size">
+              <option value="6" selected>6 colores</option>
+              <option value="8">8 colores</option>
+              <option value="9">9 colores</option>
+            </select>
+
+            <label for="color-format">formato:</label>
+            <select id="color-format">
+              <option value="hex" selected>HEX</option>
+              <option value="rgba">RGBA</option>
+              <option value="hsl">HSL</option>
+            </select>
+
+            <button type="button" id="generate-btn" class="btn-primary">
+                Generar paleta
+            </button>
+
+            <button type="button" id="save-btn" class="btn-secondary">
+                guardar paleta
+            </button>
+        </section>
+
+        <section id="palette-grid" class="palette-grid" aria live="polite"></section>
+
+        <section class="saved-seccion" aria-label="paletas guardadas">
+            <h2>Paletas guardadas</h2>
+            <div id="saved-list" class="saved-list"></div>
+        </section>    
+    </main>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="index.js"></script>
+</body>
+</html>
