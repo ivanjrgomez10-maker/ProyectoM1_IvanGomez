@@ -18,3 +18,5 @@ color-studio/
 ├── estilos.css  # Estilos visuales, cuadrícula y notificaciones
 ├── index.js     # Lógica de generación, conversión de color y localStorage
 └── README.md    # Documentación de uso y despliegue
+
+demo: https://ivanjrgomez10-maker.github.io/ProyectoM1_IvanGomez/
